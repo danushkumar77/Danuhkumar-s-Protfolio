@@ -88,6 +88,13 @@ const certificateCategories = [
                 blogLink: "/blog/hackathon-experience#intellidata"
             },
             {
+                name: "🥇 1st Prize – SysCrafters 2026 (System Design Hackathon)",
+                issuer: "Sri Eshwar College of Engineering (CSE • GDG & WiCyS)",
+                description: "Won 1st Prize in the III Year CSE System Design Hackathon, architecting scalable and resilient end-to-end system blueprints.",
+                tags: ["1st Prize", "System Design", "Architecture"],
+                blogLink: "/blog/hackathon-experience#syscrafters"
+            },
+            {
                 name: "🥈 Runner-Up – Design Thinking Hackathon",
                 issuer: "Sri Eshwar College of Engineering",
                 description: "Secured 2nd Place in the Human-Centric Design Thinking & Prototyping Hackathon.",

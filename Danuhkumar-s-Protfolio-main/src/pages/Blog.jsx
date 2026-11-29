@@ -86,7 +86,7 @@ export default function Blog() {
             </p>
             <div className="mt-6 flex flex-wrap items-center justify-center gap-4 text-xs font-bold text-white/60">
               <span className="px-3.5 py-1.5 rounded-full bg-yellow-500/10 border border-yellow-500/30 text-yellow-400 flex items-center gap-1.5">
-                🥇 2x First Prize Champion
+                🥇 3x First Prize Champion
               </span>
               <span className="px-3.5 py-1.5 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 flex items-center gap-1.5">
                 🥈 2x Runner-Up Winner
@@ -458,6 +458,205 @@ export default function Blog() {
                     <p className="text-[10px] text-white/50 mt-0.5">Sri Eshwar College of Engineering, Coimbatore • 28-29 September 2026</p>
                   </div>
                 </div>
+              </div>
+            </div>
+          </motion.section>
+
+          {/* 3. 🥇 1st Prize: SysCrafters 2026 */}
+          <motion.section 
+            id="syscrafters"
+            initial={{ opacity: 0, y: 30 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="space-y-6 scroll-mt-28"
+          >
+            <div className="flex items-center gap-3">
+              <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-amber-500/10 border border-amber-500/30 text-amber-400 shadow-lg shadow-amber-500/10">
+                <Trophy size={24} className="text-amber-400" />
+              </span>
+              <div>
+                <span className="text-xs font-black uppercase tracking-widest text-amber-400">System Design Champion</span>
+                <h2 className="text-2xl md:text-3xl font-black text-white">
+                  🥇 1st Prize: SysCrafters 2026 | The System Design Hackathon
+                </h2>
+              </div>
+            </div>
+
+            <div className="rounded-3xl border border-amber-500/20 bg-gradient-to-b from-amber-500/5 via-white/[0.02] to-transparent p-6 md:p-8 space-y-6 shadow-xl relative overflow-hidden">
+              <div className="absolute -top-24 -right-24 h-64 w-64 rounded-full bg-amber-500/10 blur-3xl pointer-events-none" />
+
+              {/* Event Metadata */}
+              <div className="flex flex-wrap items-center justify-between gap-4 pb-4 border-b border-white/10">
+                <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-white/60">
+                  <span className="flex items-center gap-1.5 text-white/80">
+                    <MapPin size={15} className="text-amber-400" /> Sri Eshwar College of Engineering, Coimbatore
+                  </span>
+                  <span className="h-1 w-1 rounded-full bg-white/20" />
+                  <span className="flex items-center gap-1.5">
+                    <Calendar size={15} className="text-accent-blue" /> 5 October 2026
+                  </span>
+                  <span className="h-1 w-1 rounded-full bg-white/20" />
+                  <span className="flex items-center gap-1.5">
+                    <Clock size={15} className="text-accent-purple" /> 9:00 AM – 4:00 PM
+                  </span>
+                  <span className="h-1 w-1 rounded-full bg-white/20" />
+                  <span className="flex items-center gap-1.5">
+                    <Users size={15} className="text-emerald-400" /> Team Size: 3 (Exclusively for III Year CSE)
+                  </span>
+                </div>
+              </div>
+
+              {/* Organiser Banner */}
+              <div className="rounded-2xl bg-white/5 border border-white/10 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+                <p className="text-white/70">
+                  <strong className="text-white">Organised by:</strong> Department of Computer Science and Engineering, Sri Eshwar College of Engineering in collaboration with <span className="text-accent-blue font-semibold">GDG</span> & <span className="text-accent-purple font-semibold">WiCyS</span>. Faculty Coordinators: <span className="text-white font-semibold">Dr. J. Sreemathy (AP/CSE)</span> & <span className="text-white font-semibold">Ms. N. Priyanka (AP/CSE)</span>.
+                </p>
+                <span className="px-3 py-1 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-400 font-bold tracking-wider shrink-0 text-center">
+                  Track: System Design & Architecture
+                </span>
+              </div>
+
+              {/* About & Challenge */}
+              <div className="grid gap-6 md:grid-cols-2">
+                <div className="space-y-3 rounded-2xl bg-white/[0.03] border border-white/5 p-5">
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-amber-400 flex items-center gap-2">
+                    <Sparkles size={16} /> About The Event
+                  </h3>
+                  <p className="text-sm text-white/70 leading-relaxed">
+                    SysCrafters 2026 was a specialized System Design Hackathon organized exclusively for III Year CSE students at Sri Eshwar College of Engineering, supported by Google Developer Group (GDG) and Women in Cybersecurity (WiCyS).
+                  </p>
+                </div>
+
+                <div className="space-y-3 rounded-2xl bg-white/[0.03] border border-white/5 p-5">
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-accent-blue flex items-center gap-2">
+                    <Target size={16} /> The System Design Challenge
+                  </h3>
+                  <p className="text-sm text-white/70 leading-relaxed">
+                    From 9:00 AM to 4:00 PM, our 3-member team designed a resilient, high-throughput software architecture from the ground up—balancing scalability, data consistency, low latency, and security trade-offs under evaluation.
+                  </p>
+                </div>
+              </div>
+
+              {/* Architecture Pillars */}
+              <div className="space-y-4 rounded-2xl bg-white/[0.03] border border-white/5 p-6">
+                <h3 className="text-base font-bold text-white flex items-center gap-2">
+                  <Lightbulb size={18} className="text-amber-400" />
+                  Our System Design Approach
+                </h3>
+
+                <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4 pt-2">
+                  <div className="rounded-xl bg-white/5 border border-white/10 p-4">
+                    <div className="flex items-center gap-2 text-amber-400 font-bold text-xs uppercase tracking-wider mb-1">
+                      <CheckCircle2 size={15} /> Pillar 1
+                    </div>
+                    <h4 className="text-sm font-semibold text-white">Requirements & Scale</h4>
+                    <p className="text-xs text-white/50 mt-1">Scoped functional and non-functional SLAs, traffic estimates, and latency budgets.</p>
+                  </div>
+
+                  <div className="rounded-xl bg-white/5 border border-white/10 p-4">
+                    <div className="flex items-center gap-2 text-accent-blue font-bold text-xs uppercase tracking-wider mb-1">
+                      <CheckCircle2 size={15} /> Pillar 2
+                    </div>
+                    <h4 className="text-sm font-semibold text-white">High-Level Architecture</h4>
+                    <p className="text-xs text-white/50 mt-1">Designed decoupled microservices, API gateways, load balancing, and async queues.</p>
+                  </div>
+
+                  <div className="rounded-xl bg-white/5 border border-white/10 p-4">
+                    <div className="flex items-center gap-2 text-accent-purple font-bold text-xs uppercase tracking-wider mb-1">
+                      <CheckCircle2 size={15} /> Pillar 3
+                    </div>
+                    <h4 className="text-sm font-semibold text-white">Data & Caching Layer</h4>
+                    <p className="text-xs text-white/50 mt-1">Structured database partitioning, read replicas, and distributed caching for low-latency reads.</p>
+                  </div>
+
+                  <div className="rounded-xl bg-white/5 border border-white/10 p-4">
+                    <div className="flex items-center gap-2 text-emerald-400 font-bold text-xs uppercase tracking-wider mb-1">
+                      <CheckCircle2 size={15} /> Pillar 4
+                    </div>
+                    <h4 className="text-sm font-semibold text-white">Security & Resilience</h4>
+                    <p className="text-xs text-white/50 mt-1">Incorporated rate limiting, fault-tolerance fallbacks, and clean trade-off defense.</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Role & Competencies */}
+              <div className="grid gap-6 md:grid-cols-2">
+                <div className="rounded-2xl bg-white/[0.03] border border-white/5 p-5 space-y-3">
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-white/90 flex items-center gap-2">
+                    <Users size={16} className="text-amber-400" /> My Role
+                  </h3>
+                  <p className="text-sm text-white/70 leading-relaxed">
+                    Co-architected the core system blueprint, led database and caching flow design, analyzed single points of failure, and presented the architecture defense to the faculty jury.
+                  </p>
+                </div>
+
+                <div className="rounded-2xl bg-white/[0.03] border border-white/5 p-5 space-y-3">
+                  <h3 className="text-sm font-bold uppercase tracking-wider text-white/90 flex items-center gap-2">
+                    <Code2 size={16} className="text-accent-blue" /> Core Focus Areas
+                  </h3>
+                  <div className="flex flex-wrap gap-2 pt-1">
+                    {["System Design", "High-Level Architecture", "Microservices", "Load Balancing", "Distributed Caching", "Database Sharding", "API Gateway", "Fault Tolerance"].map((tech) => (
+                      <span key={tech} className="rounded-lg bg-white/5 border border-white/10 px-2.5 py-1 text-xs font-medium text-white/80">
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              {/* Outcome */}
+              <div className="rounded-2xl bg-gradient-to-r from-amber-500/10 via-accent-blue/10 to-transparent border border-amber-500/30 p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+                <div className="space-y-1">
+                  <span className="text-xs font-black uppercase tracking-widest text-amber-400">Official Outcome</span>
+                  <h4 className="text-xl font-black text-white flex items-center gap-2">
+                    🏆 1st Prize Winner – SysCrafters 2026
+                  </h4>
+                  <p className="text-xs text-white/60">
+                    Awarded 1st Place trophies by Faculty Coordinators Dr. J. Sreemathy & Ms. N. Priyanka for architectural clarity and scalability.
+                  </p>
+                </div>
+                <div className="flex items-center gap-3 shrink-0">
+                  <span className="px-4 py-2 rounded-2xl bg-amber-400 text-black font-black text-xs uppercase tracking-wider shadow-lg shadow-amber-400/20">
+                    🥇 1st Prize
+                  </span>
+                </div>
+              </div>
+
+              {/* Photo Card */}
+              <div className="pt-2">
+                <div className="overflow-hidden rounded-2xl border border-white/10 bg-white/5 aspect-[16/10] relative group shadow-lg max-w-2xl mx-auto">
+                  <img
+                    src="/assets/syscrafters_award.jpg"
+                    alt="SysCrafters 2026 1st Prize Trophy Winning Moment at Sri Eshwar College of Engineering"
+                    className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/95 via-black/60 to-transparent p-4">
+                    <p className="text-xs text-white font-bold">🥇 1st Prize Trophy Winning Moment with Faculty Coordinators</p>
+                    <p className="text-[10px] text-white/50 mt-0.5">Sri Eshwar College of Engineering, Coimbatore • 5 October 2026</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Key Learnings */}
+              <div className="rounded-2xl bg-white/[0.02] border border-white/10 p-6 space-y-4">
+                <h3 className="text-sm font-bold uppercase tracking-wider text-white flex items-center gap-2">
+                  <Rocket size={16} className="text-amber-400" />
+                  Key Learnings & Takeaways
+                </h3>
+                <ul className="grid gap-3 sm:grid-cols-3 text-xs text-white/70">
+                  <li className="flex items-start gap-2.5 p-3 rounded-xl bg-white/5 border border-white/5">
+                    <div className="h-1.5 w-1.5 rounded-full bg-amber-400 mt-1.5 shrink-0" />
+                    <span>Justifying architectural trade-offs between consistency, availability, and operational simplicity.</span>
+                  </li>
+                  <li className="flex items-start gap-2.5 p-3 rounded-xl bg-white/5 border border-white/5">
+                    <div className="h-1.5 w-1.5 rounded-full bg-accent-blue mt-1.5 shrink-0" />
+                    <span>Designing resilient end-to-end systems before writing code eliminates costly scaling bottlenecks.</span>
+                  </li>
+                  <li className="flex items-start gap-2.5 p-3 rounded-xl bg-white/5 border border-white/5">
+                    <div className="h-1.5 w-1.5 rounded-full bg-accent-purple mt-1.5 shrink-0" />
+                    <span>Communicating complex distributed system diagrams clearly to a technical evaluation panel.</span>
+                  </li>
+                </ul>
               </div>
             </div>
           </motion.section>

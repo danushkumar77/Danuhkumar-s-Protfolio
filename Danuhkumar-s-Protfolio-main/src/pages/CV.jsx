@@ -407,6 +407,19 @@ export default function CV() {
                                     <ArrowRight size={14} className="text-emerald-400/50 group-hover:text-emerald-400 group-hover:translate-x-1 transition-all shrink-0" />
                                 </div>
                                 <div 
+                                    onClick={() => navigate("/blog/hackathon-experience#syscrafters")}
+                                    className="flex items-center justify-between p-2.5 rounded-xl bg-indigo-500/10 border border-indigo-500/20 hover:border-indigo-500/50 hover:bg-indigo-500/15 transition-all cursor-pointer group"
+                                >
+                                    <div className="flex items-center gap-3">
+                                        <span className="text-lg">🥇</span>
+                                        <div>
+                                            <h5 className="text-xs font-black text-white group-hover:text-indigo-400 transition-colors">1st Prize Winner – SysCrafters 2026</h5>
+                                            <p className="text-[10px] text-indigo-400/70 mt-0.5">Sri Eshwar College of Engineering • System Design Hackathon</p>
+                                        </div>
+                                    </div>
+                                    <ArrowRight size={14} className="text-indigo-400/50 group-hover:text-indigo-400 group-hover:translate-x-1 transition-all shrink-0" />
+                                </div>
+                                <div 
                                     onClick={() => navigate("/blog/hackathon-experience#design-thinking")}
                                     className="flex items-center justify-between p-2.5 rounded-xl bg-cyan-500/10 border border-cyan-500/20 hover:border-cyan-500/50 hover:bg-cyan-500/15 transition-all cursor-pointer group"
                                 >
