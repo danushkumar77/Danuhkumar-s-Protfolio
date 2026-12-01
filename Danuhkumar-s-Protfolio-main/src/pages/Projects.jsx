@@ -3,6 +3,142 @@ import { motion, useMotionValue, useTransform, useSpring, AnimatePresence } from
 import { Github, ExternalLink, Rocket } from "lucide-react";
 const projects = [
     {
+        title: "WildGuard AI – AI-Powered Wildlife Intrusion Detection & Early Warning System",
+        description: "An IoT and AI-powered wildlife intrusion detection and early warning system designed to reduce human–wildlife conflicts in forest-bordering communities. WildGuard AI uses an ESP32-CAM, PIR motion sensor, and edge-processing architecture to detect potential wildlife movement near agricultural fields and residential areas, triggering local buzzer/LED warnings alongside a planned multi-sensor fusion, TinyML classification, FastAPI backend, and React Digital Twin monitoring dashboard.",
+        tech: ["ESP32-CAM", "OV2640 Camera", "HC-SR501 PIR Sensor", "C/C++", "Arduino IDE", "Python", "FastAPI", "React.js", "Vite", "JavaScript", "Chart.js", "Leaflet", "TensorFlow Lite Micro", "Scikit-Learn", "MongoDB / Firebase Firestore"],
+        features: [
+            "Wildlife Motion Detection: Uses the HC-SR501 PIR sensor to detect movement near forest boundaries and trigger the ESP32-CAM",
+            "ESP32-CAM & Edge-Based Processing: Combines OV2640 camera capture with local embedded processing to initiate immediate detection workflows",
+            "Local Alert System: Activates a buzzer and LED when configured detection conditions are met, providing immediate on-site warnings",
+            "Multi-Sensor Fusion (Planned): Proposes integrating MAX9814 microphone and SW-420 vibration sensors to combine environmental evidence",
+            "TinyML-Based Classification (Proposed): Plans Edge Impulse and TensorFlow Lite Micro for wildlife event classification and confidence scoring",
+            "FastAPI Backend & Monitoring Dashboard (Planned): REST API architecture paired with React.js, Vite, and Chart.js for device status and incident analytics",
+            "Digital Twin & Geospatial Visualisation (Planned): Uses Leaflet mapping concepts to visualise forest-boundary monitoring nodes and intrusion events",
+            "Low-Cost Modular Architecture & LoRa Roadmap: Affordable replaceable hardware with planned LoRa communication and offline event buffering for rural areas"
+        ],
+        github: "https://github.com/danushkumar77",
+        demo: "#"
+    },
+    {
+        title: "THARA – AI-Powered Personal Assistant with 3D Interactive Interface",
+        description: "An intelligent, AI-powered personal assistant designed to provide a futuristic and interactive user experience through a 3D HUD-based interface. THARA integrates Google's Gemini API for conversational intelligence with a React-based frontend and Python FastAPI backend, creating a unified AI assistant platform combining intelligent interactions, modern UI design, smooth animations, and modular backend architecture.",
+        tech: ["React.js", "Vite", "Python", "FastAPI", "Google Gemini API", "Tailwind CSS", "Framer Motion", "JavaScript", "REST APIs", "3D HUD Interface"],
+        features: [
+            "AI-Powered Conversational Intelligence: Integrates Google Gemini API to generate intelligent responses and support natural-language interactions",
+            "Futuristic 3D HUD Interface: Features an immersive, futuristic dashboard inspired by advanced AI operating systems",
+            "Interactive React Frontend: Built using React.js and Vite for a responsive and modular user experience",
+            "FastAPI Backend Architecture: Implements a Python-based backend to handle API requests and AI service integration",
+            "Gemini AI Integration: Connects Google's Gemini models for intelligent query processing and conversational assistance",
+            "Animated User Experience: Utilises Framer Motion for smooth transitions, animations, and interactive interface elements",
+            "Modern UI Design & Communication: Uses Tailwind CSS with REST API integration between the React frontend and FastAPI backend",
+            "Modular Application Architecture: Separates frontend components, backend services, and AI integration for maintainability and expansion"
+        ],
+        github: "https://github.com/danushkumar77/Thara.git",
+        demo: "#"
+    },
+    {
+        title: "EduConnect – Full-Stack Digital Campus Collaboration & AI-Powered Community Platform",
+        description: "A comprehensive full-stack digital campus collaboration platform designed to connect students, faculty, and administrators through a unified academic communication and engagement ecosystem. EduConnect centralizes academic Q&A, campus discussions, verified FAQs, announcements, feedback management, and real-time messaging, enhanced with Google Gemini AI for automated tagging, duplicate question detection, sentiment analysis, and FAQ suggestions.",
+        tech: ["React 19", "TypeScript", "Vite", "Node.js", "Express.js", "MongoDB", "Mongoose", "Tailwind CSS", "Framer Motion", "Socket.IO", "Google Gemini API", "JWT", "BCrypt", "TanStack React Query", "Axios", "Recharts", "Docker", "Docker Compose", "Cloudinary"],
+        features: [
+            "Role-Based User Management: Dedicated Student, Faculty, and Administrator roles with secure authentication, protected routes, and RBAC",
+            "Academic Q&A Portal: Post questions, add answers, upvote responses, accept solutions, search by categories, and detect duplicate questions",
+            "Campus Discussion Hub: Interactive discussion threads, comments, replies, trending topics, and automated FAQ suggestions",
+            "AI-Powered Intelligence: Google Gemini API for automated question tagging, duplicate detection, feedback sentiment analysis, and FAQ generation with fallback logic",
+            "Verified FAQ & Announcement Management: Categorised campus knowledge hub and faculty/admin announcement publishing",
+            "Campus Feedback & Sentiment Analysis: Public and private feedback with Positive, Neutral, and Negative sentiment classification and status tracking",
+            "Real-Time Chat & Notifications: Socket.IO messaging, chat rooms, online user tracking, and real-time notifications stored in MongoDB",
+            "Gamification & Reputation System: Activity-based reputation points, five campus levels, achievement badges, and contribution leaderboards",
+            "Institutional Analytics Dashboard: Recharts insights across user distribution, academic activity, Q&A, discussions, feedback, and reports",
+            "Secure Authentication & User Profiles: JWT access/refresh tokens, BCrypt hashing, password resets, bookmarked content, and Cloudinary avatars",
+            "Content Moderation & Containerised Deployment: Admin moderation workflows alongside Docker and Docker Compose service orchestration"
+        ],
+        github: "https://github.com/danushkumar77",
+        demo: "#"
+    },
+    {
+        title: "SALESTORM – High-Concurrency Flash Sale System Design Simulator",
+        description: "A high-concurrency e-commerce Flash Sale System Simulator designed to demonstrate scalable backend architecture and handle thousands of simultaneous purchase requests without inventory overselling. Developed as part of SYSCRAFTERS 2026 – Design-First, AI-Assisted Hackathon, SALESTORM simulates real-world flash sale scenarios using concurrency control, inventory reservation, payment processing, and fault-tolerant transaction management.",
+        tech: ["Node.js", "Express.js", "JavaScript", "SQLite3", "better-sqlite3", "WebSockets", "HTML5", "CSS3", "REST APIs"],
+        features: [
+            "High-Concurrency Simulation: Simulates flash sale traffic with up to 10,000 concurrent users to evaluate backend performance under heavy demand",
+            "Optimistic Locking & Version CAS: Implements Compare-And-Swap (CAS) mechanisms to prevent race conditions and inventory overselling",
+            "Inventory Reservation System: Uses a 5-minute reservation TTL mechanism to temporarily reserve stock and automatically release expired holds",
+            "Idempotency Key Management: Prevents duplicate order creation and repeated transaction processing on retried requests",
+            "Payment Gateway Simulation: Implements payment processing workflows with failure handling and a Circuit Breaker pattern for resilience",
+            "Saga Pattern & Compensation: Handles multi-step transaction workflows with compensating actions when order or payment operations fail",
+            "Dead Letter Queue (DLQ): Captures failed processing tasks for controlled error management and recovery",
+            "Microservices-Oriented Architecture: Separates core responsibilities across Product, Cart, Sale, Inventory, Payment, and Order services",
+            "Real-Time Communication & Audit Logs: Integrates WebSockets for live simulation updates alongside transaction and inventory audit logging"
+        ],
+        github: "https://github.com/danushkumar77/SALESTORM---VERSION-1.git",
+        demo: "#"
+    },
+    {
+        title: "LinkGuard – AI-Powered Supply Chain Risk Management System",
+        description: "A comprehensive AI-based supply chain mapping and risk prediction platform providing real-time monitoring, supplier risk assessment, blockchain verification, ESG sustainability tracking, and intelligent recommendations. Trained with XGBoost, Random Forest, and Neural Networks, achieving 96.2% model accuracy and 94.8% risk prediction precision with under 2-second real-time processing.",
+        tech: ["HTML5", "CSS3", "JavaScript (ES6+)", "XGBoost", "Random Forest", "Neural Networks", "Chart.js", "D3.js"],
+        features: [
+            "AI-Powered Risk Analysis: Built-in ML models (XGBoost, Random Forest, Neural Networks) achieving 96.2% accuracy and 94.8% precision",
+            "Real-Time Monitoring: Live tracking across 20+ verified suppliers, 20+ critical components, equipment, and supply chain metrics (<2s response)",
+            "Blockchain Verification: Secure verification of supplier credentials and transactions",
+            "Sustainability & Compliance Tracking: Environmental impact monitoring, ESG compliance, and 100% regulatory compliance tracking",
+            "Interactive Analytics Dashboard: Responsive interface with Chart.js and D3.js visualizations and built-in ML training & evaluation",
+            "Comprehensive Reporting & Security: Secure role login and downloadable reports in PDF, Excel, and JSON formats"
+        ],
+        github: "https://github.com/danushkumar77/Link-Guard.git",
+        demo: "#"
+    },
+    {
+        title: "MINE SONIC – AI-Powered Underground Safety & Risk Intelligence Platform",
+        description: "A futuristic industrial safety command center designed for subterranean mining and tunnel construction operations (modeled after the SLBC Underground Tunnel in Nagarkurnool, Telangana). Integrates real-time IoT sensor telemetry, AI/ML collapse risk prediction, a 3D Subsurface Digital Twin worksite, UWB worker safety tracking, and automated emergency evacuation decision support.",
+        tech: ["React 18", "TypeScript", "Three.js", "@react-three/fiber", "Tailwind CSS", "Framer Motion", "Recharts", "Python 3.14", "FastAPI", "Uvicorn", "WebSockets"],
+        features: [
+            "3D Subterranean Digital Twin Worksite: Interactive Three.js / React Three Fiber tunnel with distance markers, steel arches, IoT pods, dynamic water intrusion, and 5 camera modes",
+            "Command Center Dashboard: Animated Overall Safety Score gauge (92/100), Active Workers (42), Active Sensors (128), Collapse Risk (7.8%), and zone risk targeting",
+            "AI Risk Prediction Engine: 24-hour collapse probability meter, Recharts predictive curves with 95% confidence intervals, factor weighting, and mitigations",
+            "Worker Safety & UWB Telemetry: Real-time UWB locator tracking, heart rate, oxygen levels, helmet signals, and LOCATE IN DIGITAL TWIN camera focus",
+            "Sensor Intelligence & Telemetry Analytics: Real-time time series charts for Vibration, Gas, Moisture, and Hydraulic pressure (15m–24h filters)",
+            "Emergency Response Center & SONIC AI Assistant: 3D evacuation vector routing, tactical dispatch controls, historical incident database, and conversational AI assistant",
+            "FastAPI Real-Time Backend: Python FastAPI & Uvicorn REST endpoints (/api/dashboard, /api/workers, /api/sensors, /api/predictions) and live WebSocket streaming (/ws/live)"
+        ],
+        github: "https://github.com/danushkumar77/Minesonic-2.0.git",
+        demo: "#"
+    },
+    {
+        title: "FluxCore – AI-Powered Smart Grid Management System | 9-Agent Multi-Agent AI Architecture",
+        description: "An intelligent, AI-driven Smart Grid Energy Management Platform developed using a 9-Agent AI Architecture, where nine specialised AI agents work together to monitor, analyse, predict, and optimise smart grid operations. The system integrates XGBoost-based machine learning for predictive analytics and Google Gemini API for AI-powered agent intelligence, enabling coordinated decision-making, energy forecasting, grid performance analysis, and intelligent energy management.",
+        tech: ["Python", "XGBoost", "Machine Learning", "Google Gemini API", "Multi-Agent AI Architecture", "Predictive Analytics", "Data Processing"],
+        features: [
+            "9 Specialised AI Agents: Designed and implemented nine dedicated AI agents, each responsible for specific smart grid management tasks",
+            "Multi-Agent Coordination: Integrates all nine agents into a unified architecture to support collaborative analysis and intelligent decision-making",
+            "Gemini API Integration: Leverages Google Gemini API to power AI-driven reasoning, contextual analysis, and agent intelligence",
+            "XGBoost Predictive Modelling: Implements XGBoost for machine learning-based predictions and smart grid analytics",
+            "Smart Grid Intelligence: Supports intelligent monitoring, operational analysis, and energy management",
+            "Predictive Analytics: Analyses energy-related data and identifies patterns to support forecasting and data-driven decisions",
+            "AI-Driven Decision Support: Combines machine learning predictions and multi-agent intelligence to support smarter grid operations",
+            "Model Performance Evaluation: Achieved MAE of 122.77, RMSE of 157.37, MAPE of 0.55%, and R² score of 0.9993 using the XGBoost predictive model"
+        ],
+        github: "https://github.com/danushkumar77/FluxCore.git",
+        demo: "#"
+    },
+    {
+        title: "EduShield – AI-Powered Student Retention Analytics Platform",
+        description: "An end-to-end Machine Learning web application designed to predict whether higher-education students are at risk of dropping out before completing their courses. By providing early predictions based on demographics, academic credit completion, financial statuses, and macroeconomic indicators, EduShield helps universities coordinate timely counseling and financial interventions.",
+        tech: ["Python", "Flask", "SQLite3", "Scikit-Learn", "XGBoost", "Pandas", "NumPy", "Plotly.js", "Bootstrap 5", "JavaScript", "HTML5/CSS3", "Joblib"],
+        features: [
+            "Institutional Analytics Dashboard: Monitor student retention rates, course-specific attrition risk, scholarship correlations, and credit-completion trends",
+            "Dataset & EDA Overview: Inspect feature attributes, schemas, missing value summaries, cohort age profiles, and raw dataset samples",
+            "7-Classifier Model Benchmarking: Compare Logistic Regression, Decision Trees, KNN, SVM, Random Forest, Gradient Boosting, and XGBoost across Accuracy, Precision, Recall, F1, and ROC-AUC",
+            "Profile-Based Risk Assessment Form: Real-time dropout risk predictions with probability dials, confidence statistics, and personalized intervention action lists",
+            "End-to-End ML Pipeline: 80:20 feature engineering split, automated model serialization (.pkl via Joblib), and production inference API",
+            "SQLite Ingestion & Audit Logs: Persistent SQLite3 database infrastructure to audit incoming predictions and store historical cohort profiles",
+            "Glassmorphism Multi-Page UI: Reusable Flask/Jinja2 templates styled with Bootstrap 5 and interactive Plotly.js visualizations"
+        ],
+        github: "https://github.com/danushkumar77/EduShield.git",
+        demo: "#"
+    },
+    {
         title: "GovSphere – Unified Citizen Services Platform",
         description: "A modern full-stack digital governance platform designed to simplify citizen accessibility to government schemes, streamline local grievance resolutions, and facilitate real-time application processing updates. GovSphere provides role-based dashboards for citizens, verified officers, and system administrators, enabling efficient scheme searches, eligibility assessments, application audits, and citizen-officer dialogues.",
         tech: ["React.js", "Next.js", "Node.js", "Express.js", "MongoDB", "Tailwind CSS", "Bootstrap", "JavaScript"],
